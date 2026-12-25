@@ -1,0 +1,5 @@
+'AP19.witnessChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AP19.verifySound' depends on axioms: [propext, Quot.sound]
+'AP19.verifyJoin' depends on axioms: [propext]
+'AP19.upperBoundIfChecked' depends on axioms: [propext, Quot.sound]
+true
